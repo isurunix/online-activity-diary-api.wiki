@@ -1,1 +1,1 @@
-See it on [apiary](https://docs.oad.apiary.io)
+See it on [apiary](http://docs.oad.apiary.io)
